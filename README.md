@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**CLabsWork/CLabsWork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ⚡ CLabsWork
 
-Here are some ideas to get you started:
+**Electronics · Software · Embedded Systems**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building circuits, writing code and creating interactive tools.
+
+</div>
+
+---
+
+## 🔧 Tech Stack
+
+`TypeScript` `JavaScript` `C++` `Python` `HTML` `CSS`
+
+`ESP32` `Arduino` `Raspberry Pi` `Electron`
+
+## 🚀 Featured Project
+
+### ⚡ Z-Circuit Studio
+
+An interactive electronics simulator featuring
+
+- Modern dark interface
+- Circuit simulation
+- Interactive NE555 inspector
+- Integrated oscilloscope
+- Portable Windows application
+
+## 🧪 Interests
+
+- Electronic circuit design
+- Embedded systems
+- Industrial automation
+- Developer tools
+
+---
+
+<div align="center">
+
+**Build · Test · Learn**
+
+</div>
